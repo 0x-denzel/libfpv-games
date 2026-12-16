@@ -113,16 +113,5 @@
     "authors": [
       { "name": "Printathan", "url": "https://github.com/Printathan" }
     ]
-  },
-  {
-    "game": "Tony Hawk's PG",
-    "download": [],
-    "source": [
-      { "name": "GitHub", "url": "https://github.com/swift502/THPG-FPV" }
-    ],
-    "media": [],
-    "authors": [
-      { "name": "swift502", "url": "https://github.com/swift502" }
-    ]
   }
 ]
